@@ -1,8 +1,6 @@
 # 股市研究室 iOS 外壳
 
-这是一个原生 iOS WKWebView 外壳，打开现有的线上股市研究室：
-
-https://harness.dianzistrom.com/
+这是一个原生 iOS WKWebView 外壳
 
 项目不保存券商凭据。登录、行情、持仓和交易研究接口仍由原站点提供。
 
