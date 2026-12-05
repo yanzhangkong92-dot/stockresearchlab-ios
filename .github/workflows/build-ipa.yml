@@ -5,7 +5,7 @@ on:
     branches: [ main, master ]
 jobs:
   build:
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
       - name: Select Xcode
@@ -15,7 +15,7 @@ jobs:
       - name: Build app
         run: |
           set -euo pipefail
-          xcodebuild             -project StockResearchLab.xcodeproj             -scheme StockResearchLab             -sdk iphoneos             -configuration Release             -derivedDataPath build/DerivedData             CONFIGURATION_BUILD_DIR=$PWD/build/App             CODE_SIGNING_ALLOWED=NO             CODE_SIGNING_REQUIRED=NO             clean build
+          xcodebuild -project StockResearchLab.xcodeproj -scheme StockResearchLab -sdk iphoneos -configuration Release -derivedDataPath build/DerivedData CONFIGURATION_BUILD_DIR=$PWD/build/App CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO clean build
       - name: Package unsigned IPA
         run: |
           set -euo pipefail
